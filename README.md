@@ -199,7 +199,7 @@ The lenses download from [`stdlogits/rs-lenses`](https://huggingface.co/stdlogit
 `scripts/pole_reads.py` (§1) also reads neuron-lens's catalog of Qwen3-8B's neurons (about 670 MB):
 
 ```bash
-hf download stdlogits/neuron-lens --repo-type dataset --include "qwen3-8b/neurons/acts/*" --local-dir ../neuron-lens/data/catalog
+hf download stdlogits/neuron-lens-qwen3 --repo-type dataset --include "qwen3-8b/mlp_neurons/acts/*" --local-dir ../neuron-lens/data/catalog
 ```
 
 The refusal judge (`scripts/judge.py`) is [Gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it). It runs

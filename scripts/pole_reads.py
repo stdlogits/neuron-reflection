@@ -14,7 +14,7 @@ from pathlib import Path
 
 import torch
 from neuron_lens.catalog import kept, lobe_signs
-from neuron_lens.neurons import directions, read_rows
+from neuron_lens.mlp_neurons import directions, read_rows
 from transformers import AutoTokenizer
 
 from neuron_reflection.axes import LensAxes, cos, unit

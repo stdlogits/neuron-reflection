@@ -1,6 +1,6 @@
 # Reflecting neurons: sparse concept edits in Qwen3-8B
 
-[@_a9lim](https://x.com/_a9lim) and [@treetowntree](https://x.com/treetowntree), with Claude; November 2026.
+[@_a9lim](https://x.com/_a9lim) and [@treetowntree](https://x.com/treetowntree); November 2026.
 Exploratory; one model. The numbers, controls and limits behind every claim
 are in [findings.md](findings.md) (cited as §N), the method in [design.md](design.md).
 

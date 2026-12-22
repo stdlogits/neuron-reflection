@@ -21,7 +21,7 @@ The edit is one dial, `H = I − k d dᵀ` along a unit-length axis `d`:
 
 No weights are trained, k = 2 is its own inverse, and `Editor.restore` undoes any edit exactly.
 
-By [@_a9lim](https://x.com/_a9lim) and [@treetowntree](https://x.com/treetowntree), with Claude. This is
+By [@_a9lim](https://x.com/_a9lim) and [@treetowntree](https://x.com/treetowntree). This is
 exploratory work on one model. The replies quoted are single samples with greedy decoding: they show the kind of
 change, not how often it happens. Rates come from scored answers, probes and a test with made-up names, against
 controls that use random axes and random neurons.

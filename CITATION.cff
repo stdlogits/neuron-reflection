@@ -7,8 +7,6 @@ authors:
     website: "https://a9l.im"
   - name: "@treetowntree"
     website: "https://logits.ml"
-  - name: "Claude"
-    website: "https://www.anthropic.com/claude"
 abstract: >-
   Edits Qwen3-8B's MLP neurons and attention heads in place, without training, by reflecting (k = 2),
   projecting (k = 1) or amplifying (k < 0) their read and write vectors along a contrast axis taken from

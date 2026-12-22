@@ -41,7 +41,7 @@ W = 1080
 FONTS = ("https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700;800"
          "&family=Wix+Madefor+Text:wght@400;500;600;700&display=block")
 CJK = "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500&display=block&text=%E7%8B%B8"  # the k = 4 reply's 狸
-CREDIT = "a9lim, claude, &amp; treetowntree"
+CREDIT = "a9lim &amp; treetowntree"
 
 
 def rec(name: str) -> dict:
